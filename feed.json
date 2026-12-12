@@ -1,0 +1,374 @@
+{
+ "updated": "23 Nov 2026 (PPRA EPMS read directly; others via web search)",
+ "items": [
+  {
+   "cat": "EOI",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-09-02",
+   "dn": "2 Sep 2026 (closed)",
+   "docs": [],
+   "donor": "World Bank",
+   "el": "Consulting firms, QCBS selection",
+   "id": "r9",
+   "pd": "2026-08-10",
+   "pub": "Ministry of Energy (Power Division), EDEIP",
+   "sec": "Energy",
+   "src": "",
+   "src2": "https://www.mangofetch.com/tenders/53b752d9-70ec-4c64-8e24-3cd2d0559bf0",
+   "t": "Consultancy firm for CTBCM market reform (ref PK-MOE-566558-CS-QCBS-CTBCM)",
+   "v": 0,
+   "val": null
+  },
+  {
+   "cat": "Grant",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-11-16",
+   "dn": "16 Nov 2026, 17:00 PKT (closed)",
+   "docs": [],
+   "donor": "Australian Government",
+   "el": "Community groups, NGOs, INGOs, educational and research institutions, registered entities",
+   "id": "r8",
+   "pd": "2026-10-08",
+   "pub": "Australian High Commission, Islamabad",
+   "sec": "Community development",
+   "src": "",
+   "src2": "https://www2.fundsforngos.org/individuals/direct-aid-program-2026-27-funding-opportunity-for-community-development/",
+   "t": "Direct Aid Program small grants for community development",
+   "v": 0,
+   "val": null,
+   "vt": "Up to AUD 60,000 per project, max two years"
+  },
+  {
+   "cat": "EOI",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-11-22",
+   "dn": "22 Nov 2026, 11:00 AM PKT (closed); international; corrigendum issued",
+   "docs": [],
+   "donor": "Government of Pakistan (PPRA)",
+   "el": "Consulting firms (as listed on the notice)",
+   "id": "p8",
+   "pd": "2026-10-16",
+   "pub": "Pakistan Railways, Lahore",
+   "sec": "Transport",
+   "src": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000014164E",
+   "t": "Upgradation of Pakistan Railways Main Line-1, Karachi-Rohri section (Project 60009-001)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "Tender",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-11-23",
+   "dn": "23 Nov 2026, country local time",
+   "docs": [],
+   "donor": "World Bank",
+   "el": "Invitation for Bids, works",
+   "id": "r4",
+   "pd": "2026-11-20",
+   "pub": "Tarbela Fourth Extension Hydropower Project (P115893)",
+   "sec": "Education",
+   "src": "https://projects.worldbank.org/en/projects-operations/opportunities",
+   "t": "Retaining wall at Government Girls High School, Hamlet, Tehsil Ghazi (Tarbela SDP)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "Consultancy",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-11-24",
+   "dn": "24 Nov 2026, 08:00 GMT+5",
+   "docs": [],
+   "donor": "UNICEF",
+   "el": "Consulting services (as listed)",
+   "id": "r10",
+   "pd": "2026-11-04",
+   "pub": "UNICEF Pakistan",
+   "sec": "Social development",
+   "src": "https://www.ungm.org/Public/Notice",
+   "src2": "https://www.developmentaid.org/tenders/view/1742150/baluchistan-cct-enrolment-gap-social-sector-investment-study-lrps-2026-9207120",
+   "t": "Baluchistan CCT enrolment gap and social sector investment study (LRPS-2026-9207120)",
+   "v": 0,
+   "val": null
+  },
+  {
+   "cat": "EOI",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-11-25",
+   "dn": "25 Nov 2026, 11:30 AM PKT; international; QCBS two-envelope",
+   "docs": [],
+   "donor": "Government of Pakistan (PPRA)",
+   "el": "Consulting firms (as listed on the notice)",
+   "id": "p1",
+   "pd": "2026-10-28",
+   "pub": "Higher Education Commission, Islamabad",
+   "sec": "Education",
+   "src": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000016997E",
+   "t": "Independent third-party review of HEC and HEC-funded higher education institutions (ref HEC-P164583)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "EOI",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-11-27",
+   "dn": "27 Nov 2026, 10:30 AM PKT; international; corrigendum issued",
+   "docs": [],
+   "donor": "Government of Pakistan (PPRA)",
+   "el": "Consulting firms (as listed on the notice)",
+   "id": "p2",
+   "pd": "2026-11-07",
+   "pub": "Private Power and Infrastructure Board (PPIB), Power Division",
+   "sec": "Energy",
+   "src": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000016931E",
+   "t": "Third-party validation of solar works, 100 MW distributed PV plants, Gilgit-Baltistan (ref P171330)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "EOI",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-11-30",
+   "dn": "30 Nov 2026, 10:30 AM PKT; international; corrigendum issued (two earlier drafts cancelled)",
+   "docs": [],
+   "donor": "Government of Pakistan (PPRA)",
+   "el": "Consulting firms (as listed on the notice)",
+   "id": "p3",
+   "pd": "2026-11-07",
+   "pub": "Private Power and Infrastructure Board (PPIB), Power Division",
+   "sec": "Energy",
+   "src": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000016977E",
+   "t": "Third-party validation of non-solar works, 100 MW distributed PV plants, Gilgit-Baltistan (ref P172878)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "EOI",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-11-30",
+   "dn": "30 Nov 2026, 11:30 AM PKT; local; framework agreement",
+   "docs": [],
+   "donor": "Government of Pakistan (PPRA)",
+   "el": "Executive search and HR consulting firms (as listed)",
+   "id": "p5",
+   "pd": "2026-11-19",
+   "pub": "Ministry of Energy (Power Division)",
+   "sec": "Governance",
+   "src": "https://epms.ppra.gov.pk/public/tenders/tender-details/FW0000018563E",
+   "t": "Prequalification of headhunting and HR consulting firms for senior management recruitment (ref FFW11175)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "EOI",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-11-30",
+   "dn": "30 Nov 2026, 11:00 AM PKT; local",
+   "docs": [],
+   "donor": "Government of Pakistan (PPRA)",
+   "el": "Consultancy firms (as listed on the notice)",
+   "id": "p7",
+   "pd": "2026-11-16",
+   "pub": "SBP Banking Services Corporation, Karachi",
+   "sec": "Finance",
+   "src": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000018244E",
+   "t": "Tax consultancy services for the State Bank of Pakistan (ref P80530)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "RFP",
+   "certs": [
+    "UNDP supplier registration"
+   ],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-12-01",
+   "dn": "1 Dec 2026, 06:00 New York time",
+   "docs": [],
+   "donor": "UNDP",
+   "el": "Firms or institutions; register on the UNDP Quantum supplier portal",
+   "id": "r1",
+   "pub": "UNDP Pakistan (ref UNDP-PAK-01759)",
+   "sec": "Livelihoods",
+   "src": "https://procurement-notices.undp.org/",
+   "src2": "https://www2.fundsforngos.org/education-2/submissions-open-for-digital-skills-training-and-youth-employment-programme-pakistan/",
+   "t": "UNDP-RFP-2026-265: Digital skills training and youth employment (7,000 youth)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "Tender",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-12-01",
+   "dn": "1 Dec 2026, country local time",
+   "docs": [],
+   "donor": "World Bank",
+   "el": "Invitation for Bids, goods",
+   "id": "r3",
+   "pd": "2026-11-20",
+   "pub": "Tarbela Fourth Extension Hydropower Project, Social Development Plan",
+   "sec": "Social development",
+   "src": "https://projects.worldbank.org/en/projects-operations/opportunities",
+   "t": "Garbage collection system, Left Bank Colony, Tarbela 4th Extension (P115893)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "EOI",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-12-03",
+   "dn": "3 Dec 2026, 03:00 PM PKT; local",
+   "docs": [],
+   "donor": "Government of Pakistan (PPRA)",
+   "el": "Consultancy firms (as listed on the notice)",
+   "id": "p4",
+   "pd": "2026-11-16",
+   "pub": "Pakistan Software Export Board (PSEB), Ministry of IT and Telecom",
+   "sec": "Information technology",
+   "src": "https://epms.ppra.gov.pk/public/tenders/tender-details/TS0000018199E",
+   "t": "EOI: ISO 27001, 27701, 42001 and 22301 consultancy firm (ref P195183)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "EOI",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-12-03",
+   "dn": "3 Dec 2026, 10:00 AM PKT; local; lots listed under TS/FW0000017734E, 7736E, 7751E, 7752E to 7756E",
+   "docs": [],
+   "donor": "Government of Pakistan (PPRA)",
+   "el": "Technical firms (as listed on the notices)",
+   "id": "p6",
+   "pd": "2026-11-08",
+   "pub": "Energy Infrastructure Development and Management Company (EIDMC), Power Division",
+   "sec": "Energy",
+   "src": "https://epms.ppra.gov.pk/public/tenders/tender-details/FW0000017734E",
+   "t": "Technical services under open framework agreements for power infrastructure projects (8 lots, e.g. FFW10114)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "Tender",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-12-04",
+   "dn": "4 Dec 2026, country local time",
+   "docs": [],
+   "donor": "World Bank",
+   "el": "Invitation for Bids, goods",
+   "id": "r2",
+   "pd": "2026-11-20",
+   "pub": "Getting Results: Access and Delivery of Quality Education Services in Balochistan",
+   "sec": "Education",
+   "src": "https://projects.worldbank.org/en/projects-operations/opportunities",
+   "t": "Procurement of laptops for female scholars under GRADES Balochistan (P507512)",
+   "v": 1,
+   "val": null
+  },
+  {
+   "cat": "Capacity-building",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-12-11",
+   "dn": "11 Dec 2026, 11:59 pm PKT",
+   "docs": [],
+   "donor": "Friends of Pakistan",
+   "el": "Pakistan-focused non-profits and social businesses",
+   "id": "r5",
+   "pub": "Friends of Pakistan with Mulago Foundation and Taleemabad",
+   "sec": "Social enterprise",
+   "src": "",
+   "src2": "https://www2.fundsforngos.org/community-development-2/submit-applications-for-friends-of-pakistan-fellowship-program/",
+   "t": "Friends of Pakistan Fellowship, 2027 cohort",
+   "v": 0,
+   "val": null
+  },
+  {
+   "cat": "Grant",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-12-16",
+   "dn": "16 Dec 2026 (aggregator listing; confirm)",
+   "docs": [],
+   "donor": "Aga Khan Development Network",
+   "el": "NGOs / non-profit organisations",
+   "id": "r6",
+   "pub": "Aga Khan Development Network",
+   "sec": "Climate",
+   "src": "",
+   "src2": "https://developmentaid.org/amp/grants-in-pakistan",
+   "t": "Micro-grants for women and youth-led climate action in Chitral",
+   "v": 0,
+   "val": null
+  },
+  {
+   "cat": "CSR",
+   "certs": [],
+   "cs": [
+    "Pakistan"
+   ],
+   "dd": "2026-12-31",
+   "dn": "31 Dec 2026",
+   "docs": [
+    "Nomination form"
+   ],
+   "donor": "L’Oréal Paris",
+   "el": "Women changemakers in non-profits, nominated via official form",
+   "id": "r7",
+   "pub": "L’Oréal Paris",
+   "sec": "Women & gender",
+   "src": "",
+   "src2": "https://www2.fundsforngos.org/fellowships/open-call-loreal-paris-women-for-worth-pakistan/",
+   "t": "L’Oréal Paris Women for Worth Pakistan: nominations",
+   "v": 0,
+   "val": 10,
+   "vt": "USD 10,000 per honoree, plus one year of mentorship"
+  }
+ ]
+}
